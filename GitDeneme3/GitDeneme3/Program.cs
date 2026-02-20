@@ -11,7 +11,7 @@ namespace GitDeneme3
         static void Main(string[] args)
         {
 
-
+            Console.WriteLine("Github Test Mesajı! Merhaba");
 
         }
     }
